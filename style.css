@@ -1,0 +1,271 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root {
+    --background: #0b0d0e;
+    --surface: #191919;
+    --border: #292929;
+    --text: #f5f5f5;
+    --muted: #888888;
+    --accent: #e5b85c;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--background);
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+    min-height: 100vh;
+    padding: 0 20px;
+}
+
+header {
+    max-width: 850px;
+    margin: auto;
+    padding: 45px 0 35px;
+    border-bottom: 1px solid var(--border);
+}
+
+header h1 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 30px;
+    letter-spacing: -2px;
+}
+
+header h1 span {
+    color: var(--accent);
+}
+
+header p {
+    color: var(--muted);
+    font-size: 10px;
+    letter-spacing: 3px;
+    margin-top: 8px;
+}
+
+main {
+    max-width: 850px;
+    margin: 45px auto;
+}
+
+.progress-section {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 30px;
+}
+
+.progress-info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.label {
+    color: var(--muted);
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.progress-info h2 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 42px;
+}
+
+.percentage {
+    color: var(--accent);
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 6px;
+    background: #303030;
+    border-radius: 10px;
+    margin-top: 24px;
+    overflow: hidden;
+}
+
+#progress-fill {
+    width: 0%;
+    height: 100%;
+    background: var(--accent);
+    border-radius: 10px;
+    transition: width 0.4s ease;
+}
+
+.progress-caption {
+    color: var(--muted);
+    font-size: 12px;
+    margin-top: 15px;
+}
+
+.add-section {
+    margin-top: 55px;
+}
+
+.add-section h2,
+.movies-section h2 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 23px;
+}
+
+.add-section > p {
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 7px;
+    margin-bottom: 22px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+input, select {
+    width: 100%;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 15px;
+    color: var(--text);
+    font-family: inherit;
+    font-size: 13px;
+    outline: none;
+}
+
+input:focus, select:focus {
+    border-color: var(--accent);
+}
+
+input::placeholder {
+    color: #777;
+}
+
+.form-row {
+    display: flex;
+    gap: 13px;
+}
+
+.form-row > * {
+    flex: 1;
+    min-width: 0;
+}
+
+button {
+    background: var(--accent);
+    color: #151515;
+    border: none;
+    padding: 15px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 700;
+    font-family: inherit;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #f2cc80;
+    transform: translateY(-1px);
+}
+
+.movies-section {
+    margin-top: 65px;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 22px;
+}
+
+.section-heading span {
+    color: var(--muted);
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.empty-message {
+    color: var(--muted);
+    font-size: 13px;
+    padding: 30px;
+    text-align: center;
+    background: var(--surface);
+    border: 1px dashed var(--border);
+    border-radius: 10px;
+}
+
+footer {
+    max-width: 850px;
+    margin: 80px auto 30px;
+    text-align: center;
+    color: #666;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+@media (max-width: 550px) {
+    header {
+        padding-top: 30px;
+    }
+
+    main {
+        margin-top: 30px;
+    }
+
+    .progress-section {
+        padding: 22px;
+    }
+
+    .progress-info h2 {
+        font-size: 35px;
+    }
+
+    .form-row {
+        flex-direction: column;
+    }
+}
+
+.movie-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 12px;
+}
+
+.movie-details h3 {
+    font-size: 15px;
+    margin-bottom: 7px;
+}
+
+.movie-details p {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.delete-button {
+    background: transparent;
+    color: #999;
+    font-size: 22px;
+    padding: 5px 12px;
+}
+
+.delete-button:hover {
+    background: #352020;
+    color: #ff7777;
+    transform: none;
+}

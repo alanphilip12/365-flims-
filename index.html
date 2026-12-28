@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>365 Films | My 2027 Movie Challenge</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>365<span>FILMS.</span></h1>
+        <p>MY PERSONAL CINEMA JOURNEY · 2027</p>
+    </header>
+
+    <main>
+
+        <section class="progress-section">
+            <div class="progress-info">
+                <div>
+                    <p class="label">YOUR PROGRESS</p>
+                    <h2><span id="watched-count">0</span> / 365</h2>
+                </div>
+                <div class="percentage" id="percentage">0%</div>
+            </div>
+
+            <div class="progress-bar">
+                <div id="progress-fill"></div>
+            </div>
+
+            <p class="progress-caption">Every film has a story. Make this year yours.</p>
+        </section>
+
+        <section class="add-section">
+            <h2>Log a movie.</h2>
+            <p>Another day, another film.</p>
+
+            <form id="movie-form">
+                <input
+                    type="text"
+                    id="movie-title"
+                    placeholder="Movie title..."
+                    required
+                >
+
+                <div class="form-row">
+                    <input type="date" id="watch-date" required>
+
+                    <select id="movie-rating" required>
+                        <option value="">Your rating</option>
+                        <option value="10">10/10</option>
+                        <option value="9">9/10</option>
+                        <option value="8">8/10</option>
+                        <option value="7">7/10</option>
+                        <option value="6">6/10</option>
+                        <option value="5">5/10</option>
+                        <option value="4">4/10</option>
+                        <option value="3">3/10</option>
+                        <option value="2">2/10</option>
+                        <option value="1">1/10</option>
+                    </select>
+                </div>
+
+                <button type="submit">+ Add movie</button>
+            </form>
+        </section>
+
+        <section class="movies-section">
+            <div class="section-heading">
+                <h2>Your movie diary.</h2>
+                <span id="movie-total">0 FILMS</span>
+            </div>
+
+            <div id="movie-list">
+                <p class="empty-message">
+                    No movies yet. Your first film awaits.
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>365 DAYS. 365 STORIES. ONE YEAR.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
